@@ -5,6 +5,14 @@
     <link>https://github.com/bosley-personal/luft-releases/releases</link>
     <description>Updates for Luft for Mac</description>
     <item>
+      <title>Luft 0.1.7</title>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Repertoire focus: right-click a move and choose Focus on This Line (or press ⌥⌘F) to narrow the tree to that line; use the Systems button to browse named openings and Mark as System to name your own.</li><li>Play Against Engine from anywhere: start a game against the engine right from Games, Explorer, Repertoires, Repertoire Training, Tactics, Courses, Position Setup (even without a database open), Endgames, or Guess the Move.</li><li>Faster and smaller: quicker database queries, notation and repertoire tree scrolling, and opening lookup; smaller app download; background engines shut down automatically when you switch pages or game tabs.</li><li>Phone transfers now work over Tailscale as well as home Wi-Fi, with stronger request signing and safer sync backups.</li><li>Polish and fixes: Courses keyboard shortcuts yield while typing or in sheets, the Command Palette stays scoped to its window, promotion choices dim the board behind them, and text zoom applies cleanly across tables and panels.</li></ul>]]></description>
+      <pubDate>Mon, 30 Nov 2026 06:29:23 +0000</pubDate>
+      <enclosure url="https://github.com/bosley-personal/luft-releases/releases/download/v0.1.7/Luft.zip" sparkle:edSignature="XJIt0/VxcOPWE/Pl8XIfFrK/ccZRjA8ICqILSPddwruwv05hJI8RaHtfFWGNo14ZEgWH8nU7vfs0Zhgyq59CCA==" length="99505865" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Luft 0.1.6</title>
       <sparkle:version>7</sparkle:version>
       <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
