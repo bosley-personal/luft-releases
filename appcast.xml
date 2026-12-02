@@ -5,6 +5,14 @@
     <link>https://github.com/bosley-personal/luft-releases/releases</link>
     <description>Updates for Luft for Mac</description>
     <item>
+      <title>Luft 0.1.8</title>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+      <description><![CDATA[<ul><li>Courses and PGN import: commentary variations that repeat the move they branch from (as in Chessable exports) stay notes instead of overtaking main lines, Right and Left Arrow stay on the line you are reading, and course edits are never marked saved until written to disk.</li><li>Lichess puzzle import now decompresses `.csv.zst` files natively inside Luft—no Homebrew or extra tools needed.</li><li>Transfer server and sync hardening: phone transfers now require signed HMAC-SHA256 requests by default (rejecting plaintext tokens), enforce strict HTTPS-only redirects and download size limits, and guard against sync tombstone churn, clock-skew deletions, and partial updates.</li><li>Engine and Play reliability: fixed UCI analysis hangs, pause/resume and clock races, duplicate Explore view shutdowns, and macOS/iOS Stockfish teardown races.</li><li>Mac polish: changing Text Size no longer resets open game windows or duplicates tabs, quitting always checks detached game windows for unsaved changes, Reload on a save conflict keeps the game open, shared move symbols support Redo, and keyboard shortcuts yield cleanly to the focused board and note editors.</li></ul>]]></description>
+      <pubDate>Wed, 02 Dec 2026 17:06:57 +0000</pubDate>
+      <enclosure url="https://github.com/bosley-personal/luft-releases/releases/download/v0.1.8/Luft.zip" sparkle:edSignature="P8c92xT4DX8nLniMEV/nD/vp9flbUqzHviB/6su449QCjscbLcB/IolYIiuB/J/CxtK+ODqU5TmvmoC9ujLADg==" length="99681396" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Luft 0.1.7</title>
       <sparkle:version>9</sparkle:version>
       <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
